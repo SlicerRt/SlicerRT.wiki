@@ -6,8 +6,8 @@
   - [[SlicerRt naming conventions]]
   - [[Known differences between trunk and stable]]
   - [[Segmentation]]
-    - [[Requests and feedback]]<br />
-    - [[Segmentation plans archive]]<br />
+    - [[Requests and feedback]]
+    - [[Segmentation plans archive]]
   - [[External beam planning]]
 - [[Events and meetings]]  
 - [[Project overview]]

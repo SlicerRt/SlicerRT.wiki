@@ -1,5 +1,5 @@
 - DICOM-RT import
   - RTIMAGE import: Datasets exported by the Corvus treatment planning system cannot be loaded properly (geometry cannot be computed for the RT image), because apparently ReferencedSOPInstanceUID points to the SeriesInstanceUID of the plan, which is not standard.
 - DVH plotting
-  - Cannot move the legend on DVH plots (#68)
-  - The V metrics volume is computed from the DVH value corresponding to the closest dose to the one below and above the requested dose using linear interpolation (#74)
+  - Cannot move the legend on DVH plots ([#68](https://app.assembla.com/spaces/slicerrt/tickets/68))
+  - The V metrics volume is computed from the DVH value corresponding to the closest dose to the one below and above the requested dose using linear interpolation ([#74](https://app.assembla.com/spaces/slicerrt/tickets/74))

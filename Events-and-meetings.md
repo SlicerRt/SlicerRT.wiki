@@ -1,14 +1,26 @@
 ### Upcoming Events
-- January 4-8: Slicer project week, Boston, MA
-- ImNO, Toronto
-- IC3DDose, Austin, TX
+- January 8-12: [Slicer project week](https://na-mic.org/wiki/Project_Week_27), Boston, MA
+- June 25-29: [Slicer project week](https://na-mic.org/wiki/Project_Week_28), Las Palmas, Spain
 
 ### Past Events
 
+#### 2017
+- September 8-9: Brazilian Congress of Medical Physics, Ribeirão Preto, Brazil
+- June 25-30: [Slicer project week](https://na-mic.org/wiki/Project_Week_25), Catanzaro Lido, Italy
+- March 15-16: [ImNO 2017](http://imno.ca/2017-symposium), London, ON, Canada
+- January 9-13: [Slicer project week](https://na-mic.org/wiki/2017_Winter_Project_Week), Boston, MA
+
+#### 2016
+- Nov 7-10: [IC3DDose 2016](https://www.emedevents.com/c/medical-conferences-2016/9th-international-conference-on-3d-radiation-dosimetry-ic3ddose), Austin, TX
+- June 20-25: [Slicer project week](https://na-mic.org/wiki/2016_Summer_Project_Week), Heidelberg, Germany
+- March 30-31: [ImNO 2016](http://imno.ca/2016-symposium), Toronto, Canada
+- January 4-8: [Slicer project week](https://na-mic.org/wiki/2016_Winter_Project_Week), Boston, MA
+
 #### 2015
 
-- June 22-24, 2015: [Slicer project week](http://www.na-mic.org/Wiki/index.php/2015_Summer_Project_Week), Barcelona, Spain.
+- June 22-24, 2015: [Slicer project week](http://www.na-mic.org/Wiki/index.php/2015_Summer_Project_Week), Barcelona, Spain
 - June 7-12, 2015: [World congress on Medical Physics and Biomedical Engineering](http://wc2015.org/). Toronto, Canada (SlicerRT and GelDosimetry tutorial)
+- March 30-31, 2015: [ImNO 2015](http://imno.ca/2015-symposium), Toronto, Canada
 - January 5-9, 2015: [Slicer project week](http://www.na-mic.org/Wiki/index.php/2015_Winter_Project_Week), Salt Lake City
 - January 2, 2015: [20150102 DICOM export meeting](https://www.assembla.com/wiki/show/slicerrt/20150102_DICOM_export_meeting)
 
@@ -20,7 +32,7 @@
 - July 3, 2014: [20140703 SlicerRT dose calculation meeting](https://app.assembla.com/wiki/show/slicerrt/20140703_SlicerRT_dose_calculation_meeting)
 - June 23-27, 2014: [NA-MIC project week](http://www.na-mic.org/Wiki/index.php/2014_Summer_Project_Week), Boston
 - March 26, 2014: OCAIRO Adaptive RT workshop
-- March 24-25, 2014: [ImNO 2014](http://imagingnetworkontario.ca/drupal/?q=node/2)
+- March 24-25, 2014: [ImNO 2014](http://imno.ca/2014-symposium)
 - March 10-14, 2014: Winter School Medical Physics, Pichl/Austria
 - March 7-9, 2014: Vienna AKH, Slicer/SlicerRT bootcamp
 - January 6-10, 2014: [NA-MIC All-hands meeting](http://www.na-mic.org/Wiki/index.php/AHM_2014%20NA-MIC%20project%20week), Salt Lake City
@@ -40,7 +52,7 @@
 - March 28, 2013: [20130328 DICOM RT Plan meeting](https://app.assembla.com/wiki/show/slicerrt/20130328_DICOM_RT_Plan_meeting)
 - March 27, 2013: [20130327 SlicerRT meeting in KGH](https://app.assembla.com/wiki/show/slicerrt/20130327_SlicerRT_meeting_in_KGH)
 - March 20, 2013: [20130320 DICOM RT Plan meeting ](https://app.assembla.com/wiki/show/slicerrt/20130320_DICOM_RT_Plan_meeting)
-- March 11-14: [Worskhop ](http://www.na-mic.org/Wiki/index.php/SlicerRT_workshop) at the [Medical University Vienna](http://www.zmpbmt.meduniwien.ac.at/index.php?id=79)
+- March 11-14: [Worskhop](http://www.na-mic.org/Wiki/index.php/SlicerRT_workshop) at the [Medical University Vienna](http://www.zmpbmt.meduniwien.ac.at/index.php?id=79)
 - March 7-11: [ECR 2013](http://www.myesr.org/cms/website.php?id=/en/research/ecr_2013_novel_technology_that_shapes_radiology_eibir_presents_imagine.htm) Vienna
 - February 27, 2013: [20130227 DICOM RT export meeting](https://app.assembla.com/wiki/show/slicerrt/20130227_DICOM_RT_export_meeting)
 - February, 2013: [ImNO](http://imagingnetworkontario.ca/drupal/?q=node/2) meeting at Toronto

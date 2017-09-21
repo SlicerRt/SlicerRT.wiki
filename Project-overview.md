@@ -68,8 +68,8 @@ A survey was sent out to OCAIRO researchersto find out the needs of the OCAIRO g
 ## Related work
 
 http://plastimatch.org/
-http://cerr.info
-http://code.google.com/p/dicompyler/
-http://code.google.com/p/radpy/
-http://www.medphys.mcgill.ca/~mmctp/MMCTP/Welcome.html (http://www.medphys.mcgill.ca/presentations/andrew2005.pdf)
-http://planunc.radonc.unc.edu/ (http://planunc.radonc.unc.edu/software/planunc/plunc_docs/UserGuide.pdf)
+<br/>http://cerr.info
+<br/>http://code.google.com/p/dicompyler/
+<br/>http://code.google.com/p/radpy/
+<br/>http://www.medphys.mcgill.ca/~mmctp/MMCTP/Welcome.html (http://www.medphys.mcgill.ca/presentations/andrew2005.pdf)
+<br/>http://planunc.radonc.unc.edu/ (http://planunc.radonc.unc.edu/software/planunc/plunc_docs/UserGuide.pdf)

@@ -6,6 +6,8 @@ People: Andras, Csaba, Steve, Jc, Andriy
 
 ## Plan
 
+[[Segmentation plans archive]]
+
 ### Phase 0
 
 - ~~Create a new node for storing segmentation: vtkMRMLLabelMapVolumeNode. This node does not have any new functionality compared to its parent class, vtkMRMLScalarVolumeNode, but it has a different class. Instead of using LabelMap custom attribute to differentiate between label map/scalar volume, the class can be checked. This paves the way for adding custom vtkMRMLLabelMapVolumeNode-derived classes that are smarter (can store overlapping contours, etc). - Done (Andras)

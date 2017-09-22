@@ -5,9 +5,9 @@ Participants (alphabetical):
 * PerkLab: Gabor Fichtinger, Anna Ilina, Andras Lasso, Csaba Pinter
 
 ## Resources
-* [GitHub issue for the development](https://github.com/SlicerRt/SlicerRT/issues/73)
-* [Data flow diagram (pptx)](https://github.com/SlicerRt/SlicerRtDoc/blob/master/technical/OrthovoltageRT_DataFlowDiagram.pptx)
 * [EGSnrc home page](https://nrc-cnrc.github.io/EGSnrc/)
+* [Data flow diagram (pptx)](https://github.com/SlicerRt/SlicerRtDoc/blob/master/technical/OrthovoltageRT_DataFlowDiagram.pptx)
+* [GitHub issue for the SlicerRT development (#73)](https://github.com/SlicerRt/SlicerRT/issues/73)
 
 ## Tasks
 * Add dose engine to External Beam Planning (Perk)

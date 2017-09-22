@@ -108,6 +108,22 @@ scene->AddNode(x)
     - ~~Define subclasses for the different beam types to store beam parameters (vtkMRMLRTPhotonBeamNode <= vtkMRMLRTBeamNode)~~
     - ~~Remove vtkRTBeamData (not really used for anything, use attributes instead)~~
 
+  - ~~Input: beam node, CT volume (, target volume, skin surface, isocenter (this should be part of a beam))~~
+  - ~~Output: one dose volume per beam, EBP adds them together (this will allow beam weighting too)~~
+  - ~~Logic provides~~
+    - ~~InitializeAccumulatedDose -> Removed~~
+    - ~~ComputeDoseByPlastimatch (move this from logic to Plastimatch plugin)~~
+    - ~~GetPresetBeamNodes -> Not created (can be got from plan node)~~
+
+  - ~~Widget provides UI file defining new beam parameters tab and widget class synchronizing the new tab's content with the proper beam subclass~~
+    - ~~Use CLI UI generator if possible (idea rejected)~~
+    - ~~Use Qt engine plugins and allow them to define beam parameters and widgets~~
+
+  - ~~vtkSlicerDoseCalculationEngine: Becomes the first plugin class, rename to vtkSlicerProtonPlastimatchDoseCalculationEngine~~
+    - ~~Use DoseAccumulation logic instead RegisterAccumulatedDose to add beam doses (apply weights too)~~
+
+  - ~~Need new directory to hold the proton plugin~~
+
 - ~~Create Beams table widget~~
   - ~~Table rows and current table row should be moved to MRML and parameter nodes respectively -> table widget takes care of this~~
 
@@ -132,19 +148,3 @@ qSlicerBeamsModuleWidget. It can probably be stripped down to a dummy module wid
 - ~~Isocenter markup and coordinates widget need to be synchronized~~
 - ~~Figure out what to do with dose calculation output~~
   - ~~Decide what to do about aperture and range compensator image~~
-
-  - ~~Input: beam node, CT volume (, target volume, skin surface, isocenter (this should be part of a beam))~~
-  - ~~Output: one dose volume per beam, EBP adds them together (this will allow beam weighting too)~~
-  - ~~Logic provides~~
-    - ~~InitializeAccumulatedDose -> Removed~~
-    - ~~ComputeDoseByPlastimatch (move this from logic to Plastimatch plugin)~~
-    - ~~GetPresetBeamNodes -> Not created (can be got from plan node)~~
-
-  - ~~Widget provides UI file defining new beam parameters tab and widget class synchronizing the new tab's content with the proper beam subclass~~
-    - ~~Use CLI UI generator if possible (idea rejected)~~
-    - ~~Use Qt engine plugins and allow them to define beam parameters and widgets~~
-
-  - ~~vtkSlicerDoseCalculationEngine: Becomes the first plugin class, rename to vtkSlicerProtonPlastimatchDoseCalculationEngine~~
-    - ~~Use DoseAccumulation logic instead RegisterAccumulatedDose to add beam doses (apply weights too)~~
-
-  - ~~Need new directory to hold the proton plugin~~

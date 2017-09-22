@@ -1,6 +1,11 @@
-## Current stable: 4.5
+## Current stable: 4.6
 
 #### Known differences to keep:
+- Changes in SlicerRT are not integrated into SlicerRT release for stable Slicer. As long as stable versions are only released annually, using the nightly is recommended.
+
+## Past stables:
+
+#### 4.5
 
 - Change in Slicer:
   - Subject hierarchy MRML moved from Subject hierarchy module to MRML core
@@ -8,10 +13,7 @@
 CMakeList files using SH MRML, IGRT self test (scope of SH node)
 - Change in Slicer:
   - vtkMRMLTableNode and widget added
-  - Affects:
-DVH module (#785)
-
-## Past stables:
+  - Affects: DVH module (#785)
 
 #### 4.4
 

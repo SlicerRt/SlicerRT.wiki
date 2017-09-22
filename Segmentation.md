@@ -8,11 +8,24 @@ People: Andras, Csaba, Steve, Jc, Andriy
 
 [[Segmentation plans archive]]
 
-### Phase 0
+### Potential requirements
 
-- ~~Create a new node for storing segmentation: vtkMRMLLabelMapVolumeNode. This node does not have any new functionality compared to its parent class, vtkMRMLScalarVolumeNode, but it has a different class. Instead of using LabelMap custom attribute to differentiate between label map/scalar volume, the class can be checked. This paves the way for adding custom vtkMRMLLabelMapVolumeNode-derived classes that are smarter (can store overlapping contours, etc). - Done (Andras)
-Topic branch: https://github.com/SlicerRt/Slicer/tree/segmentation-node (integrated into trunk)~~
-- ~~Progress tracked by ticket [#626](https://app.assembla.com/spaces/slicerrt/tickets/626) (done)~~
+- grouping: colormap is just a flat list; ontologies
+- high-resolution images: 2GB-15GB from the scanner and usually downsampled/cropped to about 1GB
+- edit contours using spline curves and control points (see ITKSnap and others)
+- define open curves and surfaces (not just volumes)
+
+### Phase 2
+
+- CLI: GetRepresentation(string) for LabelmapVolumeNodes, always returns merged labelmap, but subclass Segmentation does conversion
+- RGBA colorwash volume for merged labelmap
+- ~~Segmentation and segment selector widget: shows all segmentation objects and segments inside~~
+- ~~Fractional labelmap support (conversion classes) [#52](https://github.com/SlicerRt/SlicerRT/issues/52)~~
+  - ~~generated surface models would be smooth without additional surface post-processing (now we lose lots of information when we convert a mesh or straight line to a same-resolution mesh as the grayscale source volume), no (or much less) need for oversampling the source volume~~
+  - ~~store probabilistic segmentation results~~
+  - ~~paint and other segmentation tools could draw smooth contours~~
+  - edit in oblique planes (maybe even non-linearly transformed): allowed by storing one segment per volume and fractional volume (therefore the volume can be interpolated quite smoothly in any direction)- ~~Ontologies~~
+  - ~~Most of them proprietary, we need to define a subset of one we use locally (see FacetedVisualizer extension: filter search for ontology term)~~
 
 ### Phase 1
 
@@ -28,15 +41,16 @@ Topic branch: https://github.com/SlicerRt/Slicer/tree/segmentation-node (integra
   - ~~Segmentation object would generate a merged volume on GetImageData()~~
     - ~~displayable manager handles both scalar volumes (colored by colormap) or RGBA (color explicitly defined for each voxel) -> it is not the displayable manager, but the labelmap display code in slice layer logic that does it~~
   - ~~Allow showing multiple segmentation objects at the same time: all segmentation objects would be rendered into a single labelmap layer; labelmap selector would only select one~~
-    - Other modules (e.g., Editor) could add displayed labelmaps, too (later a special show/hide selector would be placed there instead of a simple node selector)
+    - ~~Other modules (e.g., Editor) could add displayed labelmaps, too (later a special show/hide selector would be placed there instead of a simple node selector)~~
 
 - ~~Display in 3D view:~~
   - ~~Displayable manager would ask for polydata representation for each displayed segment from the segmentation node; one actor for each segment~~
 
-- Edit in editor:
-  - Per-structure box: fill from segments
-  - Allow mask for all the other contours (for "paint over" disabled drawing)
-  - Temporarily clear segment image from segmentation object, move it to a new segmentation object, owned by the Editor (this allows to editing in a different representation; while keeping all segments in a segmentation to have the same representation)
+- ~~Create new editor module: Segment Editor~~
+  - ~~Old description: Edit in editor~~:
+    - ~~Per-structure box: fill from segments~~
+    - ~~Allow mask for all the other contours (for "paint over" disabled drawing)~~
+    - ~~Temporarily clear segment image from segmentation object, move it to a new segmentation object, owned by the Editor (this allows to editing in a different representation; while keeping all segments in a segmentation to have the same representation)~~
 
 - ~~Set name, color, tags (for grouping; tags can be put into hierarchies)~~
 - ~~Show/hide individual contours and groups (differently in each viewer)~~
@@ -44,36 +58,11 @@ Topic branch: https://github.com/SlicerRt/Slicer/tree/segmentation-node (integra
 - ~~Subject hierarchy: individual segment handling, conversions, extract representations, segment volume action~~
 - ~~RT modules: DVH, DVHComparison, DoseComparison, ContourComparison, ContourMorphology~~
 
-### Phase 2
+### Phase 0
 
-- CLI: GetRepresentation(string) for LabelmapVolumeNodes, always returns merged labelmap, but subclass Segmentation does conversion
-- RGBA colorwash volume for merged labelmap
-- ~~Segmentation and segment selector widget: shows all segmentation objects and segments inside~~
-- Fractional labelmap support (conversion classes) [#301](https://app.assembla.com/spaces/slicerrt/tickets/301)
-- Ontologies
-  - Most of them proprietary, we need to define a subset of one we use locally (see FacetedVisualizer extension: filter search for ontology term)
-
-## Potential requirements
-
-- multiple overlapping contours (per-structure volume is currently a hack in the Editor)
-  - use case: RT structure sets
-- non-binary segmentation  (fractional labelmap [#301](https://app.assembla.com/spaces/slicerrt/tickets/301)) - applications:
-  - generated surface models would be smooth without additional surface post-processing (now we lose lots of information when we convert a mesh or straight line to a same-resolution mesh as the grayscale source volume), no (or much less) need for oversampling the source volume
-  - store probabilistic segmentation results
-  - paint and other segmentation tools could draw smooth contours
-  - edit in oblique planes (maybe even non-linearly transformed): allowed by storing one segment per volume and fractional volume (therefore the volume can be interpolated quite smoothly in any direction)
-
-- ~~multiple representations: needs also automatic conversions~~
-  - use case: segmentation editing on per-structure labelmap, display as closed surface in 3D
-  - use case: edit spline curve on slices
-  - use case: compressed, multi-resolution storage for large data sets, many segments
-
-- grouping: colormap is just a flat list; ontologies
-- ~~real-time update of 3D rendering of the segmentation results~~
-- high-resolution images: 2GB-15GB from the scanner and usually downsampled/cropped to about 1GB
-- edit contours using spline curves and control points (see ITKSnap and others)
-- define open curves and surfaces (not just volumes)
-- ~~show thick and smooth contours on slices (currently labelmap contour representation is always one pixel thin and jagged)~~
+- ~~Create a new node for storing segmentation: vtkMRMLLabelMapVolumeNode. This node does not have any new functionality compared to its parent class, vtkMRMLScalarVolumeNode, but it has a different class. Instead of using LabelMap custom attribute to differentiate between label map/scalar volume, the class can be checked. This paves the way for adding custom vtkMRMLLabelMapVolumeNode-derived classes that are smarter (can store overlapping contours, etc). - Done (Andras)
+Topic branch: https://github.com/SlicerRt/Slicer/tree/segmentation-node (integrated into trunk)~~
+- ~~Progress tracked by ticket [#626](https://app.assembla.com/spaces/slicerrt/tickets/626) (done)~~
 
 ## Final design
 

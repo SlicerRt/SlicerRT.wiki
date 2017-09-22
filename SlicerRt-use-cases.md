@@ -8,6 +8,14 @@ Source: Michele Avanzo (Centro di Riferimento Oncologico di Aviano)
 - Accumulate the first phase dose with the transformed second phase dose in a weighted manner (3.125 and 2.667, respectively)
 - Compute DVH for the target and OARs using the accumulated dose distribution
 
+## Proton dose calculation
+
+Source: Greg Sharp (MGH)
+- Import CT and structure sets
+- Create and configure beams
+- Calculate proton dose
+- Export plan to treatment machine
+
 ## Computation of accumulated dose
 
 Source: Young-Bin Cho, Seungjong Oh (PMH)

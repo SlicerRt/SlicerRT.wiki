@@ -9,5 +9,6 @@
     - [[Requests and feedback]]
     - [[Segmentation plans archive]]
   - [[External beam planning]]
+    - [[Orthovoltage RT]]
 - [[Events and meetings]]  
 - [[Project overview]]

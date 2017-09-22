@@ -7,7 +7,6 @@
   - [[Known differences between trunk and stable]]
   - [[Segmentation]]
     - [[Requests and feedback]]
-    - [[Segmentation plans archive]]
   - [[External beam planning]]
     - [[Orthovoltage RT]]
 - [[Events and meetings]]  

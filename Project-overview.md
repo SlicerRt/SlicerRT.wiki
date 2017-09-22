@@ -2,9 +2,9 @@
 
 - Andras Lasso (project leader, lasso@cs.queensu.ca) - Queen's University, Kingston, ON
 - Csaba Pinter - Queen's University, Kingston, ON
-- Kevin Wang - UHN, Toronto, ON
+- ~~Kevin Wang - UHN, Toronto, ON~~
 - Greg Sharp - MGH, Boston, MA
-- Steve Pieper - Isomics, Cambridge, MA 
+- Steve Pieper - Isomics, Cambridge, MA
 
 ## Scope
 

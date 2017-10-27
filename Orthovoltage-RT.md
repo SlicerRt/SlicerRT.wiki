@@ -11,7 +11,6 @@ Participants (alphabetical):
 
 ## Tasks
 * Add dose engine to External Beam Planning (Perk)
-  * Create 3ddose file reader (Perk)
   * Generate input file about the beam configuration for DOSXYZnrc
   * Create input file about patient for DOSXYZnrc using ctcreate
   * Run DOSXYZnrc with the inputs, read the output dose
@@ -21,4 +20,5 @@ Participants (alphabetical):
 * Contour lesions from surface scan
 
 ## Done
-* ...
+* Add dose engine to External Beam Planning (Perk)
+  * Create 3ddose file reader

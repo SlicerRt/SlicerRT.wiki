@@ -15,6 +15,8 @@ Participants (alphabetical):
   * Create input file about patient for DOSXYZnrc using ctcreate
   * Run DOSXYZnrc with the inputs, read the output dose
 * Create phase space file for a typical orthovoltage beam (CCSEO)
+
+### Future
 * Verify unit head pose with beam configuration
   * Via Intel RealSense camera mounted on the unit?
 * Contour lesions from surface scan

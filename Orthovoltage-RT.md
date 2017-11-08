@@ -13,16 +13,16 @@ Participants (alphabetical):
 
 #### CT phantom
 ctcreate is used to create the “phantom” input for DOSXYZnrc, and is called with two input files
-  * Need the crcreate executable to be packaged with SlicerRT **(CCSEO)**
-  * Anonymized pelvis phantom CT scan will be sent to the PerkLab (CCSEO - done)
-* File list text file: Simply lists the CT slice files
+* Input 1: File list text file that simply lists the CT slice files
   * Ingrid has a Matlab script that creates this file, which may help (CCSEO - done)
   * Sample file list file will be needed to verify that the automatical generation is correct (CCSEO - done)
   * External Beam Planning (EBP) Orthovoltage plugin will generate the text file from the DICOM file list of the CT loaded into Slicer **(PerkLab)**
-* RED curve: could be changed later if needed, but default will be fine for now
-  * ctcreate will be called from Slicer from Python environment with the two files **(PerkLab)**
+* Input 2: RED curve (could be changed later if needed, but default will be fine for now) (CCSEO - done)
+* Anonymized pelvis phantom CT scan will be sent to the PerkLab (CCSEO - done)
+* ctcreate will be called from Slicer from Python environment with the two files **(PerkLab)**
+  * Need the ctcreate executable to be packaged with or downloaded by SlicerRT **(PerkLab)**
   * Sample output “phantom” file will be needed to verify that the conversion within Slicer is correct (CCSEO - done)
-  * There is a limit on the number of voxels (~512x512x28), so may need to crop the CT.
+  * There is a limit on the number of voxels (~512x512x28), so may need to crop the CT
 Manual cropping for now, automation to be considered later (certain area around the PTV, plus the region superficial from that area)
 #### Beam geometry: A DOSXYZnrc input file that specifies the beam to calculate dose for
 (Contains phantom file path, beam geometry, and various dose engine parameters)

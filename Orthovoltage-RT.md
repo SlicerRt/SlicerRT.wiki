@@ -32,7 +32,7 @@ Manual cropping for now, automation to be considered later (certain area around 
     * Simple plan will be created with one or two beams (AP+LR) in Eclipse and saved along the CT and the structures **(CCSEO)**
     * Ascertain that input beam geometry and phantom geometry relationship is as expected. **(CCSEO)**
   * Sample input file to DOSXYZnrc is needed for this plan to verify that automated generation of this in Slicer is correct **(CCSEO)**
-    * Input file automatically generated in Slicer using the phantom file, the loaded RT plan and its beams, and the selected engine parameters **(PerkLab)**
+    * Input file automatically generated in Slicer using the phantom file, the RT plan and its beams, and the selected engine parameters **(PerkLab)**
   * Beam geometry is specified in the regular IEC (linac) coordinate system (this work will be done using an MV plan following IEC)
     * This plan will be delivered manually using the orthovoltage machine
 

@@ -7,43 +7,42 @@ Participants (alphabetical):
 ## Resources
 * [EGSnrc home page](https://nrc-cnrc.github.io/EGSnrc/)
 * [Data flow diagram (pptx)](https://github.com/SlicerRt/SlicerRtDoc/blob/master/technical/OrthovoltageRT_DataFlowDiagram.pptx)
-* [GitHub issue for the SlicerRT development (#73)](https://github.com/SlicerRt/SlicerRT/issues/73)
+* [GitHub issue for the SlicerRT development (CCSEO73)](https://github.com/SlicerRt/SlicerRT/issues/73)
 
 ## Integrate DOSXYZnrc workflow to Slicer
-Things to do on the PerkLab side will be marked with ‘(*)’, CCSEO actionables with ‘(#)’
 
 #### CT phantom
 ctcreate is used to create the “phantom” input for DOSXYZnrc, and is called with two input files
-  * Need the crcreate executable to be packaged with SlicerRT **(#)**
-  * Anonymized pelvis phantom CT scan will be sent to the PerkLab (# - done)
+  * Need the crcreate executable to be packaged with SlicerRT **(CCSEO)**
+  * Anonymized pelvis phantom CT scan will be sent to the PerkLab (CCSEO - done)
 * File list text file: Simply lists the CT slice files
-  * Ingrid has a Matlab script that creates this file, which may help (# - done)
-  * Sample file list file will be needed to verify that the automatical generation is correct (# - done)
-  * External Beam Planning (EBP) Orthovoltage plugin will generate the text file from the DICOM file list of the CT loaded into Slicer **(*)**
+  * Ingrid has a Matlab script that creates this file, which may help (CCSEO - done)
+  * Sample file list file will be needed to verify that the automatical generation is correct (CCSEO - done)
+  * External Beam Planning (EBP) Orthovoltage plugin will generate the text file from the DICOM file list of the CT loaded into Slicer **(PerkLab)**
 * RED curve: could be changed later if needed, but default will be fine for now
-  * ctcreate will be called from Slicer from Python environment with the two files **(*)**
-  * Sample output “phantom” file will be needed to verify that the conversion within Slicer is correct (# - done)
+  * ctcreate will be called from Slicer from Python environment with the two files **(PerkLab)**
+  * Sample output “phantom” file will be needed to verify that the conversion within Slicer is correct (CCSEO - done)
   * There is a limit on the number of voxels (~512x512x28), so may need to crop the CT.
 Manual cropping for now, automation to be considered later (certain area around the PTV, plus the region superficial from that area)
 #### Beam geometry: A DOSXYZnrc input file that specifies the beam to calculate dose for
 (Contains phantom file path, beam geometry, and various dose engine parameters)
   * Expose dose engine parameters in the EBP Orthovoltage plugin
-    * List of those parameters and their default values are needed **(#)**
-    * Add parameters on the beam settings UI **(*)**
-    * Simple plan will be created with one or two beams (AP+LR) in Eclipse and saved along the CT and the structures **(#)**
-    * Ascertain that input beam geometry and phantom geometry relationship is as expected. **(#)**
-  * Sample input file to DOSXYZnrc is needed for this plan to verify that automated generation of this in Slicer is correct **(#)**
-    * Input file automatically generated in Slicer using the phantom file, the loaded RT plan and its beams, and the selected engine parameters **(*)**
+    * List of those parameters and their default values are needed **(CCSEO)**
+    * Add parameters on the beam settings UI **(PerkLab)**
+    * Simple plan will be created with one or two beams (AP+LR) in Eclipse and saved along the CT and the structures **(CCSEO)**
+    * Ascertain that input beam geometry and phantom geometry relationship is as expected. **(CCSEO)**
+  * Sample input file to DOSXYZnrc is needed for this plan to verify that automated generation of this in Slicer is correct **(CCSEO)**
+    * Input file automatically generated in Slicer using the phantom file, the loaded RT plan and its beams, and the selected engine parameters **(PerkLab)**
   * Beam geometry is specified in the regular IEC (linac) coordinate system (this work will be done using an MV plan following IEC)
     * This plan will be delivered manually using the orthovoltage machine
 
 #### Output dose file
-  * Will need sample dose calculated with the manual workflow to verify that the Slicer workflow is correct **(#)**
+  * Will need sample dose calculated with the manual workflow to verify that the Slicer workflow is correct **(CCSEO)**
     * Exact match will be expected, because MC is deterministic if the same seed is used
 
 #### Phase space file for orthvoltage unit
-  * Model orthovoltage unit in BEAMnrc and validation **(#)**
-  * Simulate phase space at a certain plane for each applicator cone used **(#)**
+  * Model orthovoltage unit in BEAMnrc and validation **(CCSEO)**
+  * Simulate phase space at a certain plane for each applicator cone used **(CCSEO)**
     * Option: create phase space for the largest field and truncate as needed
     * Option: use smaller pencil beams and assemble the particular field
 
@@ -58,10 +57,10 @@ Manual cropping for now, automation to be considered later (certain area around 
     * Patient immobilization mask on head, CTV or PTV cut out.
     * Wires (manufactured by Beekley) around cutout for contouring on CT (will not need this with surface scanning)
       * Wires create artifact in CT that skews dose calculation, so need to be exluded from the CT (will not need this with surface scanning)
-      * Anonymized screen capture from CCSEO with a patient with the wires **(#)** – will be useful for understanding and the papers
+      * Anonymized screen capture from CCSEO with a patient with the wires **(CCSEO)** – will be useful for understanding and the papers
     * Electron only: bolus on top of mask and wires
   * Lead shielding with a cutout of the shape of the lesion is added on the applicator
-    * Could be designed automatically in Slicer based on PTV and beam geometry **(*)**
+    * Could be designed automatically in Slicer based on PTV and beam geometry **(PerkLab)**
 
 ### Possible: Verify unit head pose with beam configuration
   * Via Intel RealSense camera mounted on the unit?
@@ -71,5 +70,5 @@ Manual cropping for now, automation to be considered later (certain area around 
 
 ## Done
 #### Output dose file
-  * Implement file reader in SlicerRT (*)
-  * Export dose as DICOM-RT (*)
+  * Implement file reader in SlicerRT (PerkLab)
+  * Export dose as DICOM-RT (PerkLab)

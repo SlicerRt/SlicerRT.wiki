@@ -37,6 +37,8 @@ Manual cropping for now, automation to be considered later (certain area around 
     * This plan will be delivered manually using the orthovoltage machine
 
 #### Output dose file
+  * Implement file reader in SlicerRT (PerkLab - done)
+  * Export dose as DICOM-RT (PerkLab - done)
   * Will need sample dose calculated with the manual workflow to verify that the Slicer workflow is correct **(CCSEO)**
     * Exact match will be expected, because MC is deterministic if the same seed is used
 
@@ -64,11 +66,3 @@ Manual cropping for now, automation to be considered later (certain area around 
 
 ### Possible: Verify unit head pose with beam configuration
   * Via Intel RealSense camera mounted on the unit?
-
-
-***
-
-## Done
-#### Output dose file
-  * Implement file reader in SlicerRT (PerkLab)
-  * Export dose as DICOM-RT (PerkLab)

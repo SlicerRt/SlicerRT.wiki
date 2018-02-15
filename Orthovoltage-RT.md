@@ -7,7 +7,7 @@ Participants (alphabetical):
 ## Resources
 * [EGSnrc home page](https://nrc-cnrc.github.io/EGSnrc/)
 * [Data flow diagram (pptx)](https://github.com/SlicerRt/SlicerRtDoc/blob/master/technical/OrthovoltageRT_DataFlowDiagram.pptx)
-* [GitHub issue for the SlicerRT development (CCSEO73)](https://github.com/SlicerRt/SlicerRT/issues/73)
+* [GitHub issue for the SlicerRT development (#73)](https://github.com/SlicerRt/SlicerRT/issues/73)
 
 ## Integrate DOSXYZnrc workflow to Slicer
 

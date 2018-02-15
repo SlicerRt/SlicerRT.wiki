@@ -32,7 +32,7 @@ ctcreate is used to create the “phantom” input for DOSXYZnrc, and is called 
 (Contains phantom file path, beam geometry, and various dose engine parameters)
   * Expose dose engine parameters in the EBP Orthovoltage plugin
     * List of those parameters and their default values are needed: check papers using EGSnrc for orthovoltage to see what they use **(CCSEO)**
-    * Add parameters on the beam settings UI **(PerkLab)**
+    * Add parameters on the beam settings UI **(PerkLab)** (see [screenhot](https://github.com/SlicerRt/SlicerRT/issues/73#issuecomment-366060403))
     * Simple plan will be created with one or two beams (AP+LR) in Eclipse and saved along the CT and the structures **(CCSEO)**
     * Ascertain that input beam geometry and phantom geometry relationship is as expected. **(CCSEO)**
   * Sample input file to DOSXYZnrc is needed for this plan to verify that automated generation of this in Slicer is correct **(CCSEO)**

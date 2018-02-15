@@ -16,19 +16,22 @@ ctcreate is used to create the “phantom” input for DOSXYZnrc, and is called 
   * Input 1: File list text file that simply lists the CT slice files
     * Ingrid has a Matlab script that creates this file, which may help (CCSEO - done)
     * Sample file list file will be needed to verify that the automatical generation is correct (CCSEO - done)
-    * External Beam Planning (EBP) Orthovoltage plugin will generate the text file from the DICOM file list of the CT loaded into Slicer **(PerkLab)**
+    * External Beam Planning (EBP) Orthovoltage plugin will generate the text file from the DICOM file list of the CT loaded into Slicer (PerkLab - done)
   * Input 2: RED curve (could be changed later if needed, but default will be fine for now) (CCSEO - done)
   * Anonymized pelvis phantom CT scan will be sent to the PerkLab (CCSEO - done)
-  * ctcreate will be called from Slicer from Python environment with the two files **(PerkLab)**
+  * ctcreate will be called from Slicer from Python environment with the two files (PerkLab - done)
     * Need the ctcreate executable to be packaged with or downloaded by SlicerRT (see ScreenCapture module for example) **(PerkLab)**
     * Sample output “phantom” file will be needed to verify that the conversion within Slicer is correct (CCSEO - done)
-    * There is a limit on the number of voxels (~512x512x28), so may need to crop the CT
-      * Manual cropping for now, automation to be considered later (certain area around the PTV, plus the region superficial from that area)
+    * There is a limit on the number of voxels (~512x512x28)
+      * Can change limit in ctcreate, but need to change in DOSXYZnrc too (DOSXYZnrc_user_macros)
+      * Cropping will be needed for faster execution
+        * Automated cropping (margin around the PTV and OARs, plus the region superficial from that area) **(PerkLab)**
+        * Good margin to determine (need to verify that calculation is the same as for the whole volume) **(PerkLab)**
 
 #### Beam geometry: A DOSXYZnrc input file that specifies the beam to calculate dose for
 (Contains phantom file path, beam geometry, and various dose engine parameters)
   * Expose dose engine parameters in the EBP Orthovoltage plugin
-    * List of those parameters and their default values are needed **(CCSEO)**
+    * List of those parameters and their default values are needed: check papers using EGSnrc for orthovoltage to see what they use **(CCSEO)**
     * Add parameters on the beam settings UI **(PerkLab)**
     * Simple plan will be created with one or two beams (AP+LR) in Eclipse and saved along the CT and the structures **(CCSEO)**
     * Ascertain that input beam geometry and phantom geometry relationship is as expected. **(CCSEO)**
@@ -49,6 +52,8 @@ ctcreate is used to create the “phantom” input for DOSXYZnrc, and is called 
   * Simulate phase space at a certain plane for each applicator cone used **(CCSEO)**
     * Option: create phase space for the largest field and truncate as needed
     * Option: use smaller pencil beams and assemble the particular field
+  * Ask Adrian, the head of the company about modeling of the head **(John)**
+  * Ask Tommy Knoos about orthovoltage spectrum **(John)**
 
 #### A technical note can be written on the streamlined DOSXYZnrc workflow
   * Clinics need to go through the same hurdles, because they do not have a well established workflow

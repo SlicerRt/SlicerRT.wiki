@@ -9,6 +9,6 @@
     - [[Requests and feedback]]
   - [[External beam planning]]
     - [[Orthovoltage RT]]
-    - [[Optimization]]
+    - [[Plan optimization]]
 - [[Events and meetings]]  
 - [[Project overview]]

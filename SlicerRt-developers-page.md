@@ -8,18 +8,18 @@ Prerequisites on Windows:
 Build procedure:
 - Build Slicer as described on the [Slicer build instructions](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions) page
   - When configuring Slicer:
-      - For 64-bit builds: choose "Visual Studio 12 2013 Win64" and the 64-bit Qt package that was built from source. Instructions for building Qt can be found [here](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions/Prerequisites/Qt#Windows)
-      - For 32-bit builds (not recommended): choose Visual Studio 12 2013 and an installed binary Qt package
+      - For 64-bit builds: choose "Visual Studio 14 2015 Win64" and the 64-bit Qt package that was built from source. Instructions for building Qt can be found [here](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions/Prerequisites/Qt#Windows)
+      - 32-bit builds are not recommended
   - If the build process stalls at the "Cloning into ..." step then uncheck the "Slicer_USE_GIT_PROTOCOL" option (it is somewhat slower but more robust download method, more suitable for using from behind firewalls), reconfigure, and rebuild the project
 - Checkout SlicerRT extension code using Git from https://github.com/SlicerRt/SlicerRT.git
 - When configuring the project set the Slicer_DIR to the Slicer version that you have built (e.g., c:/d/S4D/Slicer-build)
 - Open SlicerRT.sln, select the Debug/Release configuration that matches the configuration that used for Slicer build, and build ALL_BUILD
 - Start Slicer and in the application settings add the following additional module paths (replace Debug by Release if you are testing in Release mode):
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.7\cli-modules  # For unix
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.7\cli-modules\[Debug or Release]   # For windows
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.7\qt-scripted-modules
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.7\qt-loadable-modules   # For unix
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.7\qt-loadable-modules\[Debug or Release]   # For windows
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\cli-modules  # For unix
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\cli-modules\[Debug or Release]   # For windows
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\qt-scripted-modules
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\qt-loadable-modules   # For unix
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\qt-loadable-modules\[Debug or Release]   # For windows
 
 ## Automatic testing
 
@@ -46,7 +46,7 @@ Build procedure:
   - In the commit and push comment enter the following line. Replace (summary of changes) with the actual changes and MMM and NNN with the old and new svn revision number:
 ENH: SlicerRT X.YY.Z: (summary of changes)
 
-- [Request a pull to Slicer/ExtensionIndex/tree/4.6](https://github.com/SlicerRt/ExtensionsIndex/pull/new/Slicer:4.6...update-SlicerRT-4.6)
+- [Request a pull to Slicer/ExtensionIndex/tree/4.8](https://github.com/SlicerRt/ExtensionsIndex/pull/new/Slicer:4.8...update-SlicerRT-4.8)
 - Update Slicer wiki pages: [Main page](http://www.slicer.org/slicerWiki/index.php/Main_Page), [Nightly documentation](http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerRT), Stable documentation
 - (Links for the nightly releases which are now unnecessary: [SlicerRt/ExtensionIndex](https://github.com/SlicerRt/ExtensionsIndex), [nightly pull request](https://github.com/SlicerRt/ExtensionsIndex/pull/new/update-SlicerRT))
 

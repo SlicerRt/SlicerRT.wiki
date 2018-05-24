@@ -53,3 +53,9 @@
 - VTK6 new color table features could be used
 - Keep in mind the SceneView use case, where the states are defined basically by display node visibility on/off
 - Geometric decisions/conditions need to be supported on the CLI level
+
+### Greg Sharp
+
+- Greg should make a demo of how he uses Slicer for RT segmentation
+- Greg requests an erase tool for the pen effect
+

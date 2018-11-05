@@ -6,45 +6,42 @@ The ticket corresponding to this project is [#743](https://app.assembla.com/spac
 
 People: Csaba, Kevin, Greg
 
-## Tasks
+## Plan
 
 - Beam visualization
-  - Slice intersections look chaotic, fill would be much better
-  - Change color of beam when it is selected
-    - In EBP module
-    - In SH module
+  - Slice intersections look chaotic, semi-transparent fill would be much better in 2D
+  - Change color of beam when it is selected (in EBP module and in Data / SH)
+  - Beam node not sublass of model, implement displayable manager (2D too). After the dose is calculated, show that in 2D?
 
-- Lots of TODOs and commented-out code need cleaned up
-
-## Dose engine plugins
-
-- Plugins
-  - **Approach**
-    - **Plugin infrastructure for C++ dose engines, proton is the first plugin**
-    - **Matlab adaptor, interface with MatRad**
-    - **Add Cobalt60 plugin**
-
+- Dose engine plugins
   - Operations: two buttons on the bottom of the module widget
     - Calculate apertures: detach it as a separate button
     - Compute dose
+  - **Matlab adaptor, interface with MatRad**
+  - Default engine in Application Settings
 
-  - User workflow
-    - User clicks "Add beam" 
-    - User cannot edit UI of beam settings prior to clicking "Add beam"
-    - EBP identifies plugin (based on "radiation type"). 
-      - Plugin offers pre-set beams with default values for the new beam
-      - The user can choose the preset being used for the new beam
+- Ports
+  - Apertures (cerrobend blocks), MLC (different kinds! + dynamic), Target volume. Mix&match, because you want to be able to choose any of those
+    - MLC import from DICOM
+  - New MRML node and UI (tab) for that
+  - In EBP core, and provide routines for calculating MLC patterns, and applying those to calculation
+  - Port is a 2D concept so may need to think more
+  - Create port button instead of tab?
 
-    - Plugins to defines tabs in the UI if necessary (and use the basic UI for that particular beam type in general) 
-      - Version 1.0 of EBP will keep proton UI in EBP
+- Beam groups: plan contains one or more beam groups, a beam group contains one or more beams
+  - Properties defined for each beam group, which the contained beams share: Plugin dose engine, Isocenter, Target segment, Isocenter specification
+  - Rethink beam cloning
 
-- MLC
-  - Need to have MLC test file in subversion 
-  - What about loading MLC from DICOM-RT
+- Allow re-weighing beams without re-calculating individual doses
+  - Add flag (or compare modified times) for whether beam parameters changed, only do dose accumulation otherwise
+- Make weights add up to one (because prescription is for the total dose)
 
 - DRR
-  - DRR calculation logig to separate class but still within EBP logic
+  - DRR calculation logic to separate class but still within EBP logic
   - Use Planar Image module to show DRR
+  - When loading or creating DRRs, put them under the corresponding beam (also when loading from DICOM-RT)
+
+- Lots of TODOs and commented-out code need cleaned up
 
 - Add documentation to the top of this page for creating EBP plugin
 
@@ -65,6 +62,15 @@ People: Csaba, Kevin, Greg
 - Support non-external beam plans (ablation (Dionne), brachy (Sunnybrook?))
 
 ## Notes
+
+- User workflow
+  - User clicks "Add beam" 
+  - User cannot edit UI of beam settings prior to clicking "Add beam"
+  - EBP identifies plugin (based on "radiation type"). 
+    - Plugin offers pre-set beams with default values for the new beam
+    - The user can choose the preset being used for the new beam
+  - Plugins to define tabs in the UI if necessary (and use the basic UI for that particular beam type in general) 
+    - Version 1.0 of EBP will keep proton UI in EBP
 
 - Creating a node
   - Paradigm A 
@@ -148,3 +154,9 @@ qSlicerBeamsModuleWidget. It can probably be stripped down to a dummy module wid
 - ~~Isocenter markup and coordinates widget need to be synchronized~~
 - ~~Figure out what to do with dose calculation output~~
   - ~~Decide what to do about aperture and range compensator image~~
+
+- ~~Plugins~~
+  - ~~Plugin infrastructure for C++ dose engines, proton is the first plugin~~
+  - ~~Plugins to define tabs in the UI if necessary (and use the basic UI for that particular beam type in general)~~
+  - ~~Add Cobalt60 plugin~~ (won't do)
+  - ~~Allow defining dose engine plugins in separate extensions~~

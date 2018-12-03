@@ -1,4 +1,4 @@
-## Current stable: 4.6
+## Current stable: 4.10
 
 #### Known differences to keep:
 - Changes in SlicerRT are not integrated into SlicerRT release for stable Slicer. As long as stable versions are only released annually, using the nightly is recommended.

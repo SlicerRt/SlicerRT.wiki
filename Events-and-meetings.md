@@ -5,9 +5,10 @@
 ### Past Events
 
 #### 2018
-- January 8-12: [Slicer project week](https://na-mic.org/wiki/Project_Week_27), Boston, MA
+- September 16-19: [IC3DDose 2018](http://people.duke.edu/~oldha009/home.html), Kunshan, China
 - June 25-29: [Slicer project week](https://na-mic.org/wiki/Project_Week_28), Las Palmas, Spain
 - March 15-16: [ImNO 2018](http://imno.ca/2018-symposium), Toronto, ON, Canada
+- January 8-12: [Slicer project week](https://na-mic.org/wiki/Project_Week_27), Boston, MA
 
 #### 2017
 - September 8-9: Brazilian Congress of Medical Physics, Ribeirão Preto, Brazil

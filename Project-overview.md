@@ -8,8 +8,6 @@
 
 ## Scope
 
-**The planned development milestones and their contents are available here: https://www.assembla.com/spaces/slicerrt/milestones.**
-
 The following high-level functionalities are considered to be included in the toolkit:
 
 - DICOM-RT import/export in 3D Slicer

@@ -40,7 +40,7 @@ The following high-level functionalities are considered to be included in the to
 - Real-time MRI scanner control and image acquisition through OpenIGTLink
 - [Image database](https://app.assembla.com/wiki/show/slicerrt/Image_database)
 
-Use cases describing how these functions would be used for solving specific problems are described here: [SlicerRt_use_cases](https://app.assembla.com/wiki/show/slicerrt/SlicerRt_use_cases).
+Use cases describing how these functions would be used for solving specific problems are described here: [SlicerRt use cases](https://github.com/SlicerRt/SlicerRT/wiki/SlicerRt-use-cases).
 
 Target clinical applications and systems:
 - Supported procedures: MRI or US guided prostate biopsy? MRI guided gyna brachytherapy?

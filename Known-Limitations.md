@@ -1,4 +1,2 @@
 - DICOM-RT import
   - RTIMAGE import: Datasets exported by the Corvus treatment planning system cannot be loaded properly (geometry cannot be computed for the RT image), because apparently ReferencedSOPInstanceUID points to the SeriesInstanceUID of the plan, which is not standard.
-- DVH plotting
-  - Cannot move the legend on DVH plots ([#2](https://github.com/SlicerRt/SlicerRT/issues/2))

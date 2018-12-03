@@ -1,8 +1,13 @@
 ### Upcoming Events
-- January 8-12: [Slicer project week](https://na-mic.org/wiki/Project_Week_27), Boston, MA
-- June 25-29: [Slicer project week](https://na-mic.org/wiki/Project_Week_28), Las Palmas, Spain
+- January 28-February 1: [30th Slicer project week](https://na-mic.github.io/ProjectWeek/PW30_2019_GranCanaria), Las Palmas, Spain
+- June 24-28: [31st Slicer project week](https://na-mic.org/wiki/Project_Week_31), Boston, MA
 
 ### Past Events
+
+#### 2018
+- January 8-12: [Slicer project week](https://na-mic.org/wiki/Project_Week_27), Boston, MA
+- June 25-29: [Slicer project week](https://na-mic.org/wiki/Project_Week_28), Las Palmas, Spain
+- March 15-16: [ImNO 2018](http://imno.ca/2018-symposium), Toronto, ON, Canada
 
 #### 2017
 - September 8-9: Brazilian Congress of Medical Physics, Ribeirão Preto, Brazil

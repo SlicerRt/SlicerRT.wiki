@@ -1,6 +1,6 @@
 [Assembla tickets archive](http://slicerrt.github.io/legacytickets.html)
 
-## Building Slicer4 with RT extensions
+## Building 3D Slicer with RT extensions
 
 Prerequisites on Windows:
 - Install Git and TortoiseGit
@@ -8,18 +8,18 @@ Prerequisites on Windows:
 Build procedure:
 - Build Slicer as described on the [Slicer build instructions](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions) page
   - When configuring Slicer:
-      - For 64-bit builds: choose "Visual Studio 14 2015 Win64" and the 64-bit Qt package that was built from source. Instructions for building Qt can be found [here](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions/Prerequisites/Qt#Windows)
+      - For 64-bit builds: choose "Visual Studio 16 2019". For optional tooset to use (argument to -T) enter v140
       - 32-bit builds are not recommended
   - If the build process stalls at the "Cloning into ..." step then uncheck the "Slicer_USE_GIT_PROTOCOL" option (it is somewhat slower but more robust download method, more suitable for using from behind firewalls), reconfigure, and rebuild the project
 - Checkout SlicerRT extension code using Git from https://github.com/SlicerRt/SlicerRT.git
 - When configuring the project set the Slicer_DIR to the Slicer version that you have built (e.g., c:/d/S4D/Slicer-build)
 - Open SlicerRT.sln, select the Debug/Release configuration that matches the configuration that used for Slicer build, and build ALL_BUILD
 - Start Slicer and in the application settings add the following additional module paths (replace Debug by Release if you are testing in Release mode):
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\cli-modules  # For unix
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\cli-modules\[Debug or Release]   # For windows
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\qt-scripted-modules
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\qt-loadable-modules   # For unix
-  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.9\qt-loadable-modules\[Debug or Release]   # For windows
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.11\cli-modules  # For unix
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.11\cli-modules\[Debug or Release]   # For windows
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.11\qt-scripted-modules
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.11\qt-loadable-modules   # For unix
+  - &lt;SlicerRt-bin&gt;\inner-build\lib\Slicer-4.11\qt-loadable-modules\[Debug or Release]   # For windows
 
 ## Automatic testing
 
